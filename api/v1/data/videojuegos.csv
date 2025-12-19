@@ -1,0 +1,12 @@
+id,titulo,descripcion,genero,precio
+1,"Blades of Fire","Juego de acción y aventura con combate con martillo y mundo de fantasía.",Action-Adventure,59.99
+2,"Mafia: The Old Country","Precuela de Mafia ambientada en Sicilia con narrativa criminal intensa.",Action-Adventure,69.99
+3,"Doom: The Dark Ages","Shooter en primera persona ambientado en una era medieval contra demonios.",FPS,69.99
+4,"Marvel Cosmic Invasion","Beat ’em up arcade con héroes Marvel enfrentándose a invasores cósmicos.","Beat ’em up",39.99
+5,"High on Life 2","Secuela de shooter con armas parlantes y movimiento en monopatín.",FPS,59.99
+6,"Clair Obscur: Expedition 33","RPG galardonado con combates estratégicos y mundo inspirado en la Belle Époque.",RPG,59.99
+7,"Split Fiction","Aventura cooperativa donde dos jugadores atraviesan mundos conectados.","Co-op Adventure",49.99
+8,"Monster Hunter Wilds","RPG de acción de caza de monstruos con entorno expansivo.","Action RPG",69.99
+9,"Kingdom Come: Deliverance II","Secuela del RPG histórico de mundo abierto con combates realistas.",RPG,69.99
+10,"Metal Eden","Shooter en primera persona con androides y combate intenso en planetas lejanos.",FPS,59.99
+

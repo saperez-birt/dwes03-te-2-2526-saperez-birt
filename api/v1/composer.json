@@ -1,0 +1,11 @@
+{
+    "name": "dwes/autoload-composer",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Core\\": "core/"
+        }
+    },
+    "require": {}
+}
